@@ -11,3 +11,5 @@
 11. Keep all login information in database
 12. Fill catalog table and be able to show catalog in the web app
 13. Create Admin page to be able to manage users and consumer goods (catalog)
+14. Learn Servlet basics and MVC
+15. Split application logic from presentation using plain servlets and jsp
